@@ -17,7 +17,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rensilveira/swift-snapshot-testing", branch: "main"),
-        .package(url: "https://github.com/rensilveira/SnapshotTestingHEIC", branch: "master"),
+        .package(url: "https://github.com/worametmuangsiri/SnapshotTestingHEIC", branch: "macos-14-support"),
     ],
     targets: [
         .target(
