@@ -7,6 +7,7 @@ let package = Package(
     name: "SnapshotTestingStitch",
     platforms: [
         .iOS(.v16),
+        .macOS("14"),
     ],
     products: [
         .library(
